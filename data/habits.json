@@ -1,0 +1,55 @@
+[
+  {
+    "id": 1,
+    "name": "Dancing",
+    "frequency": "WEEKLY",
+    "startDate": "2025-09-03",
+    "completions": [
+      "2025-09-03"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "LEETCODE",
+    "frequency": "DAILY",
+    "startDate": "2025-09-03",
+    "completions": [
+      "2025-09-03"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "WEB DEV",
+    "frequency": "WEEKLY",
+    "startDate": "2025-09-03",
+    "completions": []
+  },
+  {
+    "id": 4,
+    "name": "Reading book",
+    "frequency": "WEEKLY",
+    "startDate": "2025-09-03",
+    "completions": []
+  },
+  {
+    "id": 1,
+    "name": "Dancing for an hour",
+    "frequency": "DAILY",
+    "startDate": "2025-09-12",
+    "completions": []
+  },
+  {
+    "id": 2,
+    "name": "Dancing for an hour",
+    "frequency": "DAILY",
+    "startDate": "2025-09-12",
+    "completions": []
+  },
+  {
+    "id": 3,
+    "name": "Dancing for an hour",
+    "frequency": "DAILY",
+    "startDate": "2025-09-12",
+    "completions": []
+  }
+]
